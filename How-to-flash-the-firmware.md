@@ -15,9 +15,9 @@ Open the tool, and choose the correct chip. Choose Develop workmode and UART loa
 
 According the flashing readme.txt, set the parameters. 
 ![image](https://github.com/user-attachments/assets/be7ad087-de47-46a7-bea9-fd830c2bc67c)
-bootloader.bin--->0x0
-portapack-external-module.bin--->0x10000
-partition-table.bin--->0x8000
+bootloader.bin--->0x0     
+portapack-external-module.bin--->0x10000    
+partition-table.bin--->0x8000    
 
 Note: You need to check the COM number after you plug the usb cable to the MDK (just plug the usb cable, do not need to click the DFU button of the MDK). For example, my COM is COM7, then I need to find this COM7 in the drop-down list and select it. Manual input is not allowed here, otherwise the software cannot execute. 
 
